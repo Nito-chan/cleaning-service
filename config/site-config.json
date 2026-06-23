@@ -1,0 +1,271 @@
+{
+  "site": {
+    "name": "Premium Clean Co.",
+    "shortName": "Premium Clean",
+    "tagline": "Premium Cleaning Services",
+    "description": "Professional residential and commercial cleaning services. Fully insured, background-checked, and eco-friendly.",
+    "url": "https://premiumcleancoco.com",
+    "lang": "en",
+    "themeColor": "#2563EB",
+    "logo": "/images/logo.svg",
+    "phone": "+1 (555) 123-4567",
+    "email": "hello@premiumcleancoco.com",
+    "address": "123 Clean Street, Suite 100, New York, NY 10001",
+    "businessHours": {
+      "weekdays": "Mon-Fri: 7:00 AM - 7:00 PM",
+      "saturday": "Sat: 8:00 AM - 5:00 PM",
+      "sunday": "Sun: Closed"
+    },
+    "social": {
+      "facebook": "https://facebook.com/premiumcleancoco",
+      "instagram": "https://instagram.com/premiumcleancoco",
+      "twitter": "https://twitter.com/premiumcleancoco",
+      "youtube": "https://youtube.com/@premiumcleancoco"
+    },
+    "googleMapsEmbedSrc": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.966309591366!2d-73.9857!3d40.7484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ0JzU0LjIiTiA3M8KwNTknMDguNCJX!5e0!3m2!1sen!2sus!4v1"
+  },
+  "theme": {
+    "primaryColor": "#2563EB",
+    "secondaryColor": "#10B981",
+    "mode": "light"
+  },
+  "nav": {
+    "links": [
+      { "label": "Home", "href": "#hero" },
+      { "label": "Services", "href": "#services" },
+      { "label": "About", "href": "#why-choose-us" },
+      { "label": "Pricing", "href": "#pricing" },
+      { "label": "Gallery", "href": "#before-after" },
+      { "label": "Reviews", "href": "#testimonials" },
+      { "label": "FAQ", "href": "#faq" },
+      { "label": "Contact", "href": "#booking" }
+    ],
+    "cta": { "label": "Get Free Quote", "href": "#booking" }
+  },
+  "hero": {
+    "title": [
+      { "text": "A Cleaner Home.", "type": "normal" },
+      { "text": "A Healthier Life.", "type": "highlight" }
+    ],
+    "description": "Professional cleaning services tailored to your needs. We bring the sparkle so you can enjoy what matters most.",
+    "primaryCta": { "label": "Get Free Quote", "href": "#booking" },
+    "secondaryCta": { "label": "Call Now", "href": "tel:+15551234567" },
+    "stats": [
+      { "value": 2500, "suffix": "+", "label": "Homes Cleaned" },
+      { "value": 4.9, "suffix": "★", "label": "Rating", "isDecimal": true },
+      { "value": 10, "suffix": "+", "label": "Years Experience" },
+      { "value": 1, "prefix": "Same", "suffix": "-Day", "label": "Service" }
+    ],
+    "trustBadges": [
+      { "icon": "shield", "label": "Fully Insured" },
+      { "icon": "check-badge", "label": "Background Checked" },
+      { "icon": "star", "label": "Satisfaction Guaranteed" },
+      { "icon": "leaf", "label": "Eco-Friendly Products" }
+    ]
+  },
+  "trustedBy": {
+    "label": "Trusted by homeowners & businesses across New York",
+    "clients": [
+      "NYC Property Mgmt",
+      "Bright Office Suites",
+      "Hudson Realty Group",
+      "Metro Dental Care",
+      "GreenLeaf Apartments",
+      "Urban Fitness Club"
+    ]
+  },
+  "services": [
+    { "id": "01", "icon": "home", "name": "House Cleaning", "description": "Regular maintenance cleaning for your home. Dusting, vacuuming, mopping, and more to keep every room fresh.", "startingPrice": "$89", "featured": true },
+    { "id": "02", "icon": "sparkles", "name": "Deep Cleaning", "description": "Thorough top-to-bottom cleaning. Every nook, cranny, and surface gets the deep treatment it deserves.", "startingPrice": "$199", "featured": true },
+    { "id": "03", "icon": "building", "name": "Office Cleaning", "description": "Professional commercial cleaning for workspaces of all sizes. Boost productivity with a clean environment.", "startingPrice": "$149", "featured": true },
+    { "id": "04", "icon": "arrow-right-circle", "name": "Move-In Cleaning", "description": "Start fresh in your new space. Comprehensive cleaning before you unpack your first box.", "startingPrice": "$179", "featured": false },
+    { "id": "05", "icon": "arrow-left-circle", "name": "Move-Out Cleaning", "description": "Get your full deposit back. Detailed cleaning that satisfies even the strictest landlord inspections.", "startingPrice": "$179", "featured": false },
+    { "id": "06", "icon": "key", "name": "Airbnb Cleaning", "description": "Turnover cleaning for short-term rentals. Consistent quality between every guest stay.", "startingPrice": "$69", "featured": false },
+    { "id": "07", "icon": "building-2", "name": "Apartment Cleaning", "description": "Tailored cleaning for apartments and condos. Flexible scheduling to fit your lifestyle.", "startingPrice": "$79", "featured": false },
+    { "id": "08", "icon": "carpet", "name": "Carpet Cleaning", "description": "Deep steam cleaning that removes stains, allergens, and odors. Extends the life of your carpets.", "startingPrice": "$49", "featured": false },
+    { "id": "09", "icon": "window", "name": "Window Cleaning", "description": "Streak-free windows inside and out. Professional-grade tools for a crystal clear view.", "startingPrice": "$99", "featured": false },
+    { "id": "10", "icon": "hammer", "name": "Post Construction Cleaning", "description": "Remove dust, debris, and construction residue. Make your new space ready for move-in.", "startingPrice": "$299", "featured": false }
+  ],
+  "beforeAfter": [
+    { "id": "kitchen", "label": "Kitchen", "imageBefore": "/images/before-after/kitchen-before.jpg", "imageAfter": "/images/before-after/kitchen-after.jpg", "timeSpent": "2.5 hours", "service": "Deep Cleaning", "review": "Absolutely amazed at the transformation. Our kitchen looks brand new!", "author": "Sarah M." },
+    { "id": "bathroom", "label": "Bathroom", "imageBefore": "/images/before-after/bathroom-before.jpg", "imageAfter": "/images/before-after/bathroom-after.jpg", "timeSpent": "1.5 hours", "service": "Deep Cleaning", "review": "The bathroom has never sparkled like this. Every tile is spotless.", "author": "James T." },
+    { "id": "living-room", "label": "Living Room", "imageBefore": "/images/before-after/living-before.jpg", "imageAfter": "/images/before-after/living-after.jpg", "timeSpent": "2 hours", "service": "Standard Clean", "review": "Finally a living room that feels truly clean. The attention to detail was incredible.", "author": "Amira K." },
+    { "id": "office", "label": "Office", "imageBefore": "/images/before-after/office-before.jpg", "imageAfter": "/images/before-after/office-after.jpg", "timeSpent": "3 hours", "service": "Office Cleaning", "review": "Our team loves coming to work now. Clean space, clear mind!", "author": "Raj P." }
+  ],
+  "whyChooseUs": [
+    { "icon": "shield", "title": "Licensed & Insured", "description": "Full liability insurance and proper licensing for your complete peace of mind." },
+    { "icon": "user-check", "title": "Background Checked Staff", "description": "Every team member undergoes thorough background screening before stepping foot in your home." },
+    { "icon": "leaf", "title": "Eco-Friendly Cleaning", "description": "We use non-toxic, biodegradable products that are safe for your family, pets, and the planet." },
+    { "icon": "dollar-sign", "title": "Flat Transparent Pricing", "description": "No hidden fees, no surprises. What we quote is what you pay." },
+    { "icon": "zap", "title": "Fast Response", "description": "Same-day and next-day service available. We work around your schedule." },
+    { "icon": "star", "title": "100% Satisfaction Guarantee", "description": "Not happy? We'll re-clean for free. Your satisfaction is our promise." },
+    { "icon": "calendar", "title": "Flexible Scheduling", "description": "Book online anytime. Morning, afternoon, evening, or weekends — we adapt to you." },
+    { "icon": "lock", "title": "No Hidden Fees", "description": "The price you see is the price you pay. No surprise charges, ever." }
+  ],
+  "process": [
+    { "id": "01", "icon": "file-text", "title": "Request Quote", "description": "Fill out our quick form or give us a call. Get a free, no-obligation quote in minutes." },
+    { "id": "02", "icon": "calendar", "title": "Choose Date", "description": "Pick a time that works for you. Morning, afternoon, or evening — we're flexible." },
+    { "id": "03", "icon": "sparkles", "title": "Professional Cleaning", "description": "Our trained team arrives on time with all equipment and eco-friendly supplies ready." },
+    { "id": "04", "icon": "clipboard-check", "title": "Final Inspection", "description": "We inspect every room with you to ensure every detail meets our premium standards." },
+    { "id": "05", "icon": "home", "title": "Enjoy Your Clean Space", "description": "Relax and breathe easy. Your home or office is spotless, healthy, and refreshed." }
+  ],
+  "pricing": [
+    {
+      "name": "Basic Clean",
+      "price": "$89",
+      "period": "/visit",
+      "description": "Perfect for regular weekly or bi-weekly maintenance.",
+      "features": [
+        { "text": "Dusting all surfaces", "included": true },
+        { "text": "Vacuuming & mopping", "included": true },
+        { "text": "Kitchen wipe-down", "included": true },
+        { "text": "Bathroom cleaning", "included": true },
+        { "text": "Trash removal", "included": true },
+        { "text": "Inside windows", "included": false },
+        { "text": "Deep carpet shampoo", "included": false },
+        { "text": "Refrigerator cleaning", "included": false }
+      ],
+      "duration": "1-2 hours",
+      "cta": "Get Basic Clean",
+      "featured": false
+    },
+    {
+      "name": "Standard Clean",
+      "price": "$149",
+      "period": "/visit",
+      "description": "Our most popular plan. A thorough clean for the whole home.",
+      "features": [
+        { "text": "Everything in Basic", "included": true },
+        { "text": "Baseboard detailing", "included": true },
+        { "text": "Light switch & doorknob sanitizing", "included": true },
+        { "text": "Inside windows (all rooms)", "included": true },
+        { "text": "Appliance exterior cleaning", "included": true },
+        { "text": "Under furniture cleaning", "included": true },
+        { "text": "Deep carpet shampoo", "included": false },
+        { "text": "Refrigerator cleaning", "included": false }
+      ],
+      "duration": "2-3 hours",
+      "cta": "Get Standard Clean",
+      "featured": true
+    },
+    {
+      "name": "Deep Clean",
+      "price": "$249",
+      "period": "/visit",
+      "description": "Complete top-to-bottom transformation. Ideal for spring cleaning or special occasions.",
+      "features": [
+        { "text": "Everything in Standard", "included": true },
+        { "text": "Inside cabinets & drawers", "included": true },
+        { "text": "Inside oven & refrigerator", "included": true },
+        { "text": "Deep carpet shampoo (3 rooms)", "included": true },
+        { "text": "Window tracks & sills", "included": true },
+        { "text": "Light fixtures & ceiling fans", "included": true },
+        { "text": "Blinds & curtain cleaning", "included": true },
+        { "text": "Wall spot cleaning", "included": true }
+      ],
+      "duration": "4-6 hours",
+      "cta": "Get Deep Clean",
+      "featured": false
+    }
+  ],
+  "testimonials": [
+    { "id": "01", "name": "Sarah M.", "avatar": "/images/team/avatar-1.jpg", "rating": 5, "text": "I've been using Premium Clean Co. for over a year now. They're reliable, thorough, and always leave my home smelling fresh. Highly recommend!", "city": "Manhattan, NY", "service": "Standard Clean" },
+    { "id": "02", "name": "James T.", "avatar": "/images/team/avatar-2.jpg", "rating": 5, "text": "The deep cleaning service transformed our apartment. Every corner was spotless. The team was professional, fast, and incredibly detail-oriented.", "city": "Brooklyn, NY", "service": "Deep Cleaning" },
+    { "id": "03", "name": "Amira K.", "avatar": "/images/team/avatar-3.jpg", "rating": 5, "text": "We use them for our office cleaning and the difference is night and day. Our team loves coming to a fresh, clean workspace every morning.", "city": "Queens, NY", "service": "Office Cleaning" },
+    { "id": "04", "name": "Raj P.", "avatar": "/images/team/avatar-4.jpg", "rating": 4, "text": "Great move-out cleaning service. Got our full deposit back without any issues. The team was punctual and very professional.", "city": "Bronx, NY", "service": "Move-Out Cleaning" },
+    { "id": "05", "name": "Emily R.", "avatar": "/images/team/avatar-5.jpg", "rating": 5, "text": "Same-day service saved me before a family visit! The online booking was seamless and the cleaners arrived right on time. Incredible work.", "city": "Staten Island, NY", "service": "House Cleaning" },
+    { "id": "06", "name": "Michael L.", "avatar": "/images/team/avatar-6.jpg", "rating": 5, "text": "Eco-friendly cleaning that actually works! I love that they use non-toxic products. Our home is clean AND safe for our toddler and pets.", "city": "Manhattan, NY", "service": "Standard Clean" }
+  ],
+  "stats": [
+    { "value": 5000, "suffix": "+", "label": "Happy Clients" },
+    { "value": 25000, "suffix": "+", "label": "Rooms Cleaned" },
+    { "value": 98, "suffix": "%", "label": "Repeat Customers" },
+    { "value": 4.9, "suffix": "★", "label": "Average Rating", "isDecimal": true }
+  ],
+  "team": [
+    { "name": "Carlos Rivera", "position": "Founder & Lead Cleaner", "photo": "/images/team/team-1.jpg", "yearsExperience": 12, "bio": "With over a decade in the cleaning industry, Carlos founded Premium Clean Co. with a mission to raise the standard of home care." },
+    { "name": "Maria Gonzalez", "position": "Senior Cleaning Specialist", "photo": "/images/team/team-2.jpg", "yearsExperience": 8, "bio": "Maria is detail-obsessed and takes pride in transforming even the most challenging spaces. She leads our deep cleaning team." },
+    { "name": "David Chen", "position": "Operations Manager", "photo": "/images/team/team-3.jpg", "yearsExperience": 6, "bio": "David ensures every job runs smoothly — from scheduling to quality control. He's the reason our service is consistently excellent." },
+    { "name": "Jessica Williams", "position": "Eco-Cleaning Specialist", "photo": "/images/team/team-4.jpg", "yearsExperience": 5, "bio": "Jessica is our green cleaning expert. She researches and selects the safest, most effective eco-friendly products for every job." }
+  ],
+  "serviceAreas": {
+    "center": [40.7128, -74.006],
+    "zoom": 11,
+    "cities": [
+      "Manhattan", "Brooklyn", "Queens", "Bronx", "Staten Island",
+      "Hoboken", "Jersey City", "Astoria", "Williamsburg", "Long Island City",
+      "Park Slope", "Upper East Side", "Upper West Side", "SoHo", "Tribeca",
+      "Chelsea", "Greenwich Village", "Harlem", "DUMBO", "Bushwick"
+    ],
+    "placeholderZip": "10001"
+  },
+  "faq": [
+    { "question": "How much does cleaning cost?", "answer": "Our prices vary based on the size of your space and the type of cleaning you need. Basic clean starts at $89, standard at $149, and deep clean at $249. Get a free instant quote by filling out our online form or calling us." },
+    { "question": "Do I need to be home?", "answer": "Not at all! Many of our clients provide a key or door code and trust us to clean while they're at work. We're fully insured and background-checked for your peace of mind." },
+    { "question": "Do you bring supplies?", "answer": "Yes! We bring all cleaning supplies, tools, and equipment. We use eco-friendly, non-toxic products. If you prefer we use your products, just let us know." },
+    { "question": "Are pets okay?", "answer": "Absolutely. We love pets! Our eco-friendly products are pet-safe, and our team is trained to work around your furry friends comfortably." },
+    { "question": "How long does it take?", "answer": "Typical cleaning sessions range from 1-2 hours for a basic clean to 4-6 hours for a deep clean. The exact time depends on the size of your space and the level of cleaning." },
+    { "question": "What payment methods do you accept?", "answer": "We accept all major credit cards (Visa, Mastercard, Amex), debit cards, digital wallets (Apple Pay, Google Pay), and bank transfers. Payment is due after completion." },
+    { "question": "Do you offer recurring discounts?", "answer": "Yes! Weekly and bi-weekly clients enjoy discounted rates. We also offer a referral program where you earn $25 credit for every friend you refer." },
+    { "question": "What if I'm not satisfied?", "answer": "Your satisfaction is guaranteed. If something isn't up to standard, contact us within 24 hours and we'll re-clean that area for free — no questions asked." }
+  ],
+  "certifications": [
+    { "name": "Licensed", "icon": "file-check" },
+    { "name": "Bonded", "icon": "shield" },
+    { "name": "Insured", "icon": "check-badge" },
+    { "name": "Google Reviews", "icon": "google" },
+    { "name": "Satisfaction Guarantee", "icon": "star" },
+    { "name": "Eco-Certified", "icon": "leaf" }
+  ],
+  "blogPosts": [
+    { "id": "01", "title": "Spring Cleaning Checklist: Your Room-by-Room Guide", "excerpt": "Get your home sparkling clean this spring with our comprehensive room-by-room checklist. From kitchen to bedroom, we've got you covered.", "image": "/images/blog/spring-cleaning.jpg", "date": "March 15, 2026", "slug": "spring-cleaning-checklist" },
+    { "id": "02", "title": "How Often Should You Deep Clean Your Home?", "excerpt": "Wondering if it's time for a deep clean? We break down the recommended frequency for every room and surface in your home.", "image": "/images/blog/deep-clean-frequency.jpg", "date": "February 28, 2026", "slug": "how-often-deep-clean" },
+    { "id": "03", "title": "How to Remove Carpet Stains: Complete Guide", "excerpt": "From red wine to pet accidents, learn the proven techniques to remove every type of carpet stain quickly and effectively.", "image": "/images/blog/carpet-stains.jpg", "date": "January 20, 2026", "slug": "remove-carpet-stains" }
+  ],
+  "footer": {
+    "description": "Premium Clean Co. is New York's trusted cleaning service provider. We deliver spotless results with eco-friendly products and professional care.",
+    "quickLinks": [
+      { "label": "Home", "href": "#hero" },
+      { "label": "Services", "href": "#services" },
+      { "label": "About Us", "href": "#why-choose-us" },
+      { "label": "Pricing", "href": "#pricing" },
+      { "label": "Gallery", "href": "#before-after" },
+      { "label": "Reviews", "href": "#testimonials" },
+      { "label": "FAQ", "href": "#faq" },
+      { "label": "Contact", "href": "#booking" }
+    ],
+    "serviceLinks": [
+      { "label": "House Cleaning", "href": "#services" },
+      { "label": "Deep Cleaning", "href": "#services" },
+      { "label": "Office Cleaning", "href": "#services" },
+      { "label": "Move-In/Out Cleaning", "href": "#services" },
+      { "label": "Airbnb Cleaning", "href": "#services" },
+      { "label": "Carpet Cleaning", "href": "#services" }
+    ],
+    "areaLinks": [
+      { "label": "Manhattan", "href": "#service-areas" },
+      { "label": "Brooklyn", "href": "#service-areas" },
+      { "label": "Queens", "href": "#service-areas" },
+      { "label": "Bronx", "href": "#service-areas" },
+      { "label": "Staten Island", "href": "#service-areas" },
+      { "label": "Hoboken", "href": "#service-areas" }
+    ],
+    "newsletterPlaceholder": "Enter your email for tips & offers"
+  },
+  "chatbot": {
+    "name": "Cleaning Assistant",
+    "greeting": "Hi there! 👋 I'm your Premium Clean assistant. How can I help you today?",
+    "responses": {
+      "pricing": "Our pricing starts at $89 for Basic Clean, $149 for Standard Clean, and $249 for Deep Clean. Want a precise quote? Use our booking form!",
+      "booking": "You can book online through our booking form, or call us at +1 (555) 123-4567. Same-day service is often available!",
+      "availability": "We're available Mon-Fri 7AM-7PM and Sat 8AM-5PM. Same-day and next-day service is available in most areas!",
+      "products": "We use eco-friendly, non-toxic cleaning products that are safe for your family and pets. If you prefer specific products, we can use yours!",
+      "default": "I'm here to help! You can ask me about pricing, booking, availability, or our cleaning products. Or visit our booking form to get a free quote!"
+    }
+  },
+  "seo": {
+    "title": "Premium Clean Co. | Professional Cleaning Services New York",
+    "description": "New York's trusted cleaning service. Fully insured, background-checked, eco-friendly. Residential & commercial cleaning. Same-day service available. Get a free quote!",
+    "keywords": "cleaning service, house cleaning, deep cleaning, office cleaning, New York cleaner, eco-friendly cleaning, same-day cleaning"
+  }
+}
