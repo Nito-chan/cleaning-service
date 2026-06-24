@@ -1,15 +1,15 @@
 {
   "site": {
-    "name": "Premium Clean Co.",
-    "shortName": "Premium Clean",
-    "tagline": "Premium Cleaning Services",
-    "description": "Professional residential and commercial cleaning services. Fully insured, background-checked, and eco-friendly.",
-    "url": "https://premiumcleancoco.com",
+    "name": "Sparkle and Shine Cleaning Co.",
+    "shortName": "Sparkle & Shine",
+    "tagline": "Professional Cleaning Services",
+    "description": "Expert residential and commercial cleaning services. Fully insured, background-checked, and eco-friendly.",
+    "url": "https://sparkleandshinecleaning.com",
     "lang": "en",
     "themeColor": "#2563EB",
-    "logo": "/images/logo.svg",
+    "logo": "/images/logo.png",
     "phone": "+1 (555) 123-4567",
-    "email": "hello@premiumcleancoco.com",
+    "email": "hello@sparkleandshinecleaning.com",
     "address": "123 Clean Street, Suite 100, New York, NY 10001",
     "businessHours": {
       "weekdays": "Mon-Fri: 7:00 AM - 7:00 PM",
@@ -17,10 +17,10 @@
       "sunday": "Sun: Closed"
     },
     "social": {
-      "facebook": "https://facebook.com/premiumcleancoco",
-      "instagram": "https://instagram.com/premiumcleancoco",
-      "twitter": "https://twitter.com/premiumcleancoco",
-      "youtube": "https://youtube.com/@premiumcleancoco"
+      "facebook": "https://facebook.com/sparkleandshineco",
+      "instagram": "https://instagram.com/sparkleandshineco",
+      "twitter": "https://twitter.com/sparkleandshineco",
+      "youtube": "https://youtube.com/@sparkleandshineco"
     },
     "googleMapsEmbedSrc": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.966309591366!2d-73.9857!3d40.7484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ0JzU0LjIiTiA3M8KwNTknMDguNCJX!5e0!3m2!1sen!2sus!4v1"
   },
@@ -87,10 +87,10 @@
     { "id": "10", "icon": "hammer", "name": "Post Construction Cleaning", "description": "Remove dust, debris, and construction residue. Make your new space ready for move-in.", "startingPrice": "$299", "featured": false }
   ],
   "beforeAfter": [
-    { "id": "kitchen", "label": "Kitchen", "imageBefore": "/images/before-after/kitchen-before.jpg", "imageAfter": "/images/before-after/kitchen-after.jpg", "timeSpent": "2.5 hours", "service": "Deep Cleaning", "review": "Absolutely amazed at the transformation. Our kitchen looks brand new!", "author": "Sarah M." },
-    { "id": "bathroom", "label": "Bathroom", "imageBefore": "/images/before-after/bathroom-before.jpg", "imageAfter": "/images/before-after/bathroom-after.jpg", "timeSpent": "1.5 hours", "service": "Deep Cleaning", "review": "The bathroom has never sparkled like this. Every tile is spotless.", "author": "James T." },
-    { "id": "living-room", "label": "Living Room", "imageBefore": "/images/before-after/living-before.jpg", "imageAfter": "/images/before-after/living-after.jpg", "timeSpent": "2 hours", "service": "Standard Clean", "review": "Finally a living room that feels truly clean. The attention to detail was incredible.", "author": "Amira K." },
-    { "id": "office", "label": "Office", "imageBefore": "/images/before-after/office-before.jpg", "imageAfter": "/images/before-after/office-after.jpg", "timeSpent": "3 hours", "service": "Office Cleaning", "review": "Our team loves coming to work now. Clean space, clear mind!", "author": "Raj P." }
+    { "id": "kitchen", "label": "Kitchen", "imageBefore": "/images/before-after/kitchen-before.jpeg", "imageAfter": "/images/before-after/kitchen-after.jpeg", "timeSpent": "2.5 hours", "service": "Deep Cleaning", "review": "Absolutely amazed at the transformation. Our kitchen looks brand new!", "author": "Sarah M." },
+    { "id": "bathroom", "label": "Bathroom", "imageBefore": "/images/before-after/bathroom-before.jpeg", "imageAfter": "/images/before-after/bathroom-after.jpeg", "timeSpent": "1.5 hours", "service": "Deep Cleaning", "review": "The bathroom has never sparkled like this. Every tile is spotless.", "author": "James T." },
+    { "id": "living-room", "label": "Living Room", "imageBefore": "/images/before-after/living-before.jpeg", "imageAfter": "/images/before-after/living-after.jpeg", "timeSpent": "2 hours", "service": "Standard Clean", "review": "Finally a living room that feels truly clean. The attention to detail was incredible.", "author": "Amira K." },
+    { "id": "office", "label": "Office", "imageBefore": "/images/before-after/office-before.jpeg", "imageAfter": "/images/before-after/office-after.jpeg", "timeSpent": "3 hours", "service": "Office Cleaning", "review": "Our team loves coming to work now. Clean space, clear mind!", "author": "Raj P." }
   ],
   "whyChooseUs": [
     { "icon": "shield", "title": "Licensed & Insured", "description": "Full liability insurance and proper licensing for your complete peace of mind." },
@@ -169,7 +169,7 @@
     }
   ],
   "testimonials": [
-    { "id": "01", "name": "Sarah M.", "avatar": "/images/team/avatar-1.jpg", "rating": 5, "text": "I've been using Premium Clean Co. for over a year now. They're reliable, thorough, and always leave my home smelling fresh. Highly recommend!", "city": "Manhattan, NY", "service": "Standard Clean" },
+    { "id": "01", "name": "Sarah M.", "avatar": "/images/team/avatar-1.jpg", "rating": 5, "text": "I've been using Sparkle and Shine for over a year now. They're reliable, thorough, and always leave my home smelling fresh. Highly recommend!", "city": "Manhattan, NY", "service": "Standard Clean" },
     { "id": "02", "name": "James T.", "avatar": "/images/team/avatar-2.jpg", "rating": 5, "text": "The deep cleaning service transformed our apartment. Every corner was spotless. The team was professional, fast, and incredibly detail-oriented.", "city": "Brooklyn, NY", "service": "Deep Cleaning" },
     { "id": "03", "name": "Amira K.", "avatar": "/images/team/avatar-3.jpg", "rating": 5, "text": "We use them for our office cleaning and the difference is night and day. Our team loves coming to a fresh, clean workspace every morning.", "city": "Queens, NY", "service": "Office Cleaning" },
     { "id": "04", "name": "Raj P.", "avatar": "/images/team/avatar-4.jpg", "rating": 4, "text": "Great move-out cleaning service. Got our full deposit back without any issues. The team was punctual and very professional.", "city": "Bronx, NY", "service": "Move-Out Cleaning" },
@@ -183,7 +183,7 @@
     { "value": 4.9, "suffix": "★", "label": "Average Rating", "isDecimal": true }
   ],
   "team": [
-    { "name": "Carlos Rivera", "position": "Founder & Lead Cleaner", "photo": "/images/team/team-1.jpg", "yearsExperience": 12, "bio": "With over a decade in the cleaning industry, Carlos founded Premium Clean Co. with a mission to raise the standard of home care." },
+    { "name": "Carlos Rivera", "position": "Founder & Lead Cleaner", "photo": "/images/team/team-1.jpg", "yearsExperience": 12, "bio": "With over a decade in the cleaning industry, Carlos founded Sparkle and Shine Cleaning Co. with a mission to raise the standard of home care." },
     { "name": "Maria Gonzalez", "position": "Senior Cleaning Specialist", "photo": "/images/team/team-2.jpg", "yearsExperience": 8, "bio": "Maria is detail-obsessed and takes pride in transforming even the most challenging spaces. She leads our deep cleaning team." },
     { "name": "David Chen", "position": "Operations Manager", "photo": "/images/team/team-3.jpg", "yearsExperience": 6, "bio": "David ensures every job runs smoothly — from scheduling to quality control. He's the reason our service is consistently excellent." },
     { "name": "Jessica Williams", "position": "Eco-Cleaning Specialist", "photo": "/images/team/team-4.jpg", "yearsExperience": 5, "bio": "Jessica is our green cleaning expert. She researches and selects the safest, most effective eco-friendly products for every job." }
@@ -223,7 +223,7 @@
     { "id": "03", "title": "How to Remove Carpet Stains: Complete Guide", "excerpt": "From red wine to pet accidents, learn the proven techniques to remove every type of carpet stain quickly and effectively.", "image": "/images/blog/carpet-stains.jpg", "date": "January 20, 2026", "slug": "remove-carpet-stains" }
   ],
   "footer": {
-    "description": "Premium Clean Co. is New York's trusted cleaning service provider. We deliver spotless results with eco-friendly products and professional care.",
+    "description": "Sparkle and Shine Cleaning Co. is New York's trusted cleaning service provider. We deliver spotless results with eco-friendly products and professional care.",
     "quickLinks": [
       { "label": "Home", "href": "#hero" },
       { "label": "Services", "href": "#services" },
@@ -254,7 +254,7 @@
   },
   "chatbot": {
     "name": "Cleaning Assistant",
-    "greeting": "Hi there! 👋 I'm your Premium Clean assistant. How can I help you today?",
+    "greeting": "Hi there! 👋 I'm your Sparkle and Shine assistant. How can I help you today?",
     "responses": {
       "pricing": "Our pricing starts at $89 for Basic Clean, $149 for Standard Clean, and $249 for Deep Clean. Want a precise quote? Use our booking form!",
       "booking": "You can book online through our booking form, or call us at +1 (555) 123-4567. Same-day service is often available!",
@@ -264,7 +264,7 @@
     }
   },
   "seo": {
-    "title": "Premium Clean Co. | Professional Cleaning Services New York",
+    "title": "Sparkle and Shine Cleaning Co. | Professional Cleaning Services New York",
     "description": "New York's trusted cleaning service. Fully insured, background-checked, eco-friendly. Residential & commercial cleaning. Same-day service available. Get a free quote!",
     "keywords": "cleaning service, house cleaning, deep cleaning, office cleaning, New York cleaner, eco-friendly cleaning, same-day cleaning"
   }

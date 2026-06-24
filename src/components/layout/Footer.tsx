@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 import type { Footer as FooterType, SiteInfo } from '@/types';
 
 interface FooterProps {
@@ -23,9 +24,7 @@ export function Footer({ footer, site }: FooterProps) {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-12">
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-[var(--primary)] flex items-center justify-center text-white font-bold text-sm">
-                PC
-              </div>
+              <Image src="/images/logo.png" alt={site.name} width={32} height={32} className="w-8 h-8 rounded-lg object-contain" />
               <span className="text-lg font-bold text-[var(--text)]">{site.name}</span>
             </div>
             <p className="text-sm text-[var(--text-secondary)] mb-4 max-w-sm">

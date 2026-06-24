@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Button } from '@/components/ui/Button';
 import { useThemeContext } from '@/providers/ThemeProvider';
@@ -33,11 +34,9 @@ export function Navbar({ nav, site }: NavbarProps) {
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <div className="flex items-center justify-between h-16 md:h-20">
             <a href="#hero" className="flex items-center gap-2 group">
-              <div className="w-8 h-8 rounded-lg bg-[var(--primary)] flex items-center justify-center text-white font-bold text-sm group-hover:scale-105 transition-transform">
-                PC
-              </div>
+              <Image src="/images/logo.png" alt={site.name} width={32} height={32} className="w-8 h-8 rounded-lg object-contain group-hover:scale-105 transition-transform" />
               <span className="text-lg font-bold text-[var(--text)] hidden sm:block">
-                Premium Clean
+                {site.shortName}
               </span>
             </a>
 

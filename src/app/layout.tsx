@@ -13,9 +13,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Premium Clean Co. | Professional Cleaning Services New York",
+  metadataBase: new URL("https://sparkleandshinecleaning.com"),
+  title: "Sparkle and Shine Cleaning Co. | Professional Cleaning Services New York",
   description: "New York's trusted cleaning service. Fully insured, background-checked, eco-friendly. Residential & commercial cleaning. Same-day service available. Get a free quote!",
   keywords: "cleaning service, house cleaning, deep cleaning, office cleaning, New York cleaner, eco-friendly cleaning, same-day cleaning",
+  icons: {
+    icon: "/images/logo.png",
+    shortcut: "/images/logo.png",
+    apple: "/images/logo.png",
+  },
+  openGraph: {
+    title: "Sparkle and Shine Cleaning Co.",
+    description: "New York's trusted cleaning service. Fully insured, background-checked, eco-friendly.",
+    images: [{ url: "/images/hero.jpg" }],
+  },
 };
 
 export default function RootLayout({

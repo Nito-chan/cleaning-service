@@ -43,16 +43,23 @@ export function Testimonials({ items }: TestimonialsProps) {
           title="What Our Clients Say"
           subtitle="Don't take our word for it — hear from real people who trust us with their homes and businesses."
         />
-        <div
-          ref={scrollRef}
-          onMouseEnter={() => setIsPaused(true)}
-          onMouseLeave={() => setIsPaused(false)}
-          className="flex gap-6 overflow-x-hidden pb-4 cursor-grab active:cursor-grabbing"
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
         >
-          {[...items, ...items].map((item, idx) => (
-            <TestimonialCard key={`${item.id}-${idx}`} testimonial={item} />
-          ))}
-        </div>
+          <div
+            ref={scrollRef}
+            onMouseEnter={() => setIsPaused(true)}
+            onMouseLeave={() => setIsPaused(false)}
+            className="flex gap-6 overflow-x-hidden pb-4 cursor-grab active:cursor-grabbing"
+          >
+            {[...items, ...items].map((item, idx) => (
+              <TestimonialCard key={`${item.id}-${idx}`} testimonial={item} />
+            ))}
+          </div>
+        </motion.div>
       </div>
     </section>
   );

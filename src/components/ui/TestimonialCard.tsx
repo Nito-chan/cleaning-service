@@ -1,3 +1,4 @@
+import { motion } from 'framer-motion';
 import type { Testimonial } from '@/types';
 
 interface TestimonialCardProps {
@@ -6,7 +7,12 @@ interface TestimonialCardProps {
 
 export function TestimonialCard({ testimonial }: TestimonialCardProps) {
   return (
-    <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] p-6 md:p-8 min-w-[320px] md:min-w-[400px] shrink-0">
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.4 }}
+      className="rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] p-6 md:p-8 min-w-[320px] md:min-w-[400px] shrink-0">
       <div className="flex items-center gap-1 mb-4">
         {Array.from({ length: 5 }).map((_, i) => (
           <svg
@@ -32,6 +38,6 @@ export function TestimonialCard({ testimonial }: TestimonialCardProps) {
         </div>
         <span className="ml-auto text-xs text-[var(--primary)] font-medium">{testimonial.service}</span>
       </div>
-    </div>
+    </motion.div>
   );
 }
