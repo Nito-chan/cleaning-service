@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 import type { Testimonial } from '@/types';
 
@@ -43,8 +44,14 @@ export function TestimonialCard({ testimonial }: TestimonialCardProps) {
         </p>
       </div>
       <div className="flex items-center gap-3 pt-4 border-t border-[var(--border-light)]">
-        <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[var(--primary)] to-[var(--primary-light)] flex items-center justify-center text-white font-bold text-sm shrink-0">
-          {testimonial.name.charAt(0)}
+        <div className="w-10 h-10 rounded-full overflow-hidden bg-gradient-to-br from-[var(--primary)]/20 to-[var(--primary)]/10 ring-1 ring-[var(--border)] shrink-0">
+          <Image
+            src={testimonial.avatar}
+            alt={testimonial.name}
+            width={40}
+            height={40}
+            className="w-full h-full object-cover"
+          />
         </div>
         <div className="min-w-0">
           <div className="text-sm font-semibold text-[var(--text)] truncate">{testimonial.name}</div>

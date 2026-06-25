@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 import type { TeamMember } from '@/types';
 
@@ -18,9 +19,13 @@ export function TeamCard({ member, index }: TeamCardProps) {
       className="group text-center"
     >
       <div className="relative w-40 h-40 mx-auto mb-5 rounded-2xl overflow-hidden bg-gradient-to-br from-[var(--primary)]/10 to-[var(--primary)]/5 ring-1 ring-[var(--border)]">
-        <div className="w-full h-full flex items-center justify-center text-3xl font-bold text-[var(--primary)]/50">
-          {member.name.charAt(0)}
-        </div>
+        <Image
+          src={member.photo}
+          alt={member.name}
+          width={160}
+          height={160}
+          className="w-full h-full object-cover"
+        />
       </div>
       <h3 className="text-base font-bold text-[var(--text)]">{member.name}</h3>
       <p className="text-sm text-[var(--primary)] font-medium mb-1">{member.position}</p>
