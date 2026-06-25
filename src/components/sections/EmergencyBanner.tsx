@@ -28,7 +28,7 @@ export function EmergencyBanner({ phone }: EmergencyBannerProps) {
               Same-day availability in most areas. We&apos;re ready when you are.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
-              <Button href="#booking" size="lg" className="bg-white text-gray-900 hover:bg-white/90 shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0">
+              <Button href="#booking" variant="secondary" size="lg" className="shadow-lg hover:shadow-xl">
                 Book Emergency Clean
               </Button>
               <a
