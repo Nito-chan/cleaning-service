@@ -24,8 +24,8 @@ export function BlogPreview({ posts }: BlogPreviewProps) {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-30px' }}
-              transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="group rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] overflow-hidden hover:shadow-lg transition-all duration-300"
+              transition={{ duration: 0.4, delay: idx * 0.08 }}
+              className="group rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] overflow-hidden hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
             >
               <div className="aspect-[16/9] bg-gradient-to-br from-[var(--primary)]/10 to-[var(--secondary)]/10 flex items-center justify-center">
                 <svg className="w-12 h-12 text-[var(--primary)]/30" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1}>
@@ -37,11 +37,11 @@ export function BlogPreview({ posts }: BlogPreviewProps) {
                 <h3 className="text-base font-bold text-[var(--text)] mt-1 mb-2 group-hover:text-[var(--primary)] transition-colors line-clamp-2">
                   {post.title}
                 </h3>
-                <p className="text-sm text-[var(--text-secondary)] line-clamp-2 mb-3">
+                <p className="text-sm text-[var(--text-secondary)] line-clamp-2 mb-3 leading-relaxed">
                   {post.excerpt}
                 </p>
                 <a href="#" className="text-sm font-semibold text-[var(--primary)] hover:underline">
-                  Read More →
+                  Read More &rarr;
                 </a>
               </div>
             </motion.article>

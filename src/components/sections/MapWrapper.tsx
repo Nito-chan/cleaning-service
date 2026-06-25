@@ -24,7 +24,7 @@ export function MapWrapper({ center, zoom }: MapWrapperProps) {
         attribution: '&copy; <a href="https://www.openstreetmap.org/">OSM</a>',
       }).addTo(map);
 
-      L.marker(center).addTo(map).bindPopup('Premium Clean Co. — Serving all of NYC');
+      L.marker(center).addTo(map).bindPopup('Sparkle and Shine Cleaning Co. — Serving all of NYC');
 
       mapInstance.current = map;
     }

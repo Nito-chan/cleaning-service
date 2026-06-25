@@ -41,16 +41,23 @@ export function MobileMenu({ nav, site, isDark, mounted, onToggleTheme, onClose 
       aria-modal="true"
       aria-label="Navigation menu"
     >
-      <div className="absolute inset-0 bg-black/50 backdrop-blur-sm" onClick={onClose} />
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        transition={{ duration: 0.2 }}
+        className="absolute inset-0 bg-black/40 backdrop-blur-sm"
+        onClick={onClose}
+      />
       <motion.div
         initial={{ x: '100%' }}
         animate={{ x: 0 }}
         exit={{ x: '100%' }}
-        transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-        className="absolute right-0 top-0 bottom-0 w-full max-w-sm bg-[var(--bg)] shadow-xl"
+        transition={{ type: 'spring', damping: 30, stiffness: 300 }}
+        className="absolute right-0 top-0 bottom-0 w-full max-w-sm bg-[var(--bg)] shadow-2xl"
       >
-        <div className="flex items-center justify-between p-4 border-b border-[var(--border)]">
-          <span className="font-bold text-[var(--text)]">Menu</span>
+        <div className="flex items-center justify-between p-5 border-b border-[var(--border)]">
+          <span className="font-bold text-[var(--text)]">{site.shortName}</span>
           <div className="flex items-center gap-2">
             {mounted && (
               <button
@@ -80,7 +87,7 @@ export function MobileMenu({ nav, site, isDark, mounted, onToggleTheme, onClose 
             </button>
           </div>
         </div>
-        <div className="p-4 space-y-1">
+        <div className="p-5 space-y-1">
           {nav.links.map((link) => (
             <a
               key={link.label}
@@ -92,7 +99,7 @@ export function MobileMenu({ nav, site, isDark, mounted, onToggleTheme, onClose 
             </a>
           ))}
         </div>
-        <div className="p-4 border-t border-[var(--border)] space-y-3">
+        <div className="p-5 border-t border-[var(--border)] space-y-3">
           <a
             href={`tel:${site.phone}`}
             className="flex items-center gap-2 text-sm font-medium text-[var(--primary)]"

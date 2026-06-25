@@ -16,19 +16,19 @@ export function Certifications({ items }: CertificationsProps) {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="text-center text-sm text-[var(--text-muted)] font-medium mb-8"
+          className="text-center text-xs text-[var(--text-muted)] font-medium mb-6 tracking-widest uppercase"
         >
           Our Credentials
         </motion.p>
-        <div className="flex flex-wrap items-center justify-center gap-6">
+        <div className="flex flex-wrap items-center justify-center gap-4">
           {items.map((cert, idx) => (
             <motion.div
               key={cert.name}
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
-              transition={{ delay: idx * 0.08 }}
-              className="flex items-center gap-2 px-5 py-3 rounded-xl bg-[var(--bg-card)] border border-[var(--border)] shadow-sm hover:shadow-md transition-shadow"
+              transition={{ delay: idx * 0.06 }}
+              className="flex items-center gap-2.5 px-5 py-3 rounded-xl bg-[var(--bg-card)] border border-[var(--border)] shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200"
             >
               <span className="text-[var(--primary)]">
                 <ServiceIcon name={cert.icon} className="w-5 h-5" />

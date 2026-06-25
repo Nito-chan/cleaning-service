@@ -12,6 +12,8 @@ interface ServiceAreasProps {
   data: ServiceAreasType;
 }
 
+const inputClass = 'flex-1 px-4 py-2.5 rounded-xl border bg-[var(--bg)] text-sm text-[var(--text)] placeholder:text-[var(--text-muted)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)] focus:border-[var(--primary)] transition-all duration-200';
+
 export function ServiceAreas({ data }: ServiceAreasProps) {
   const [zip, setZip] = useState('');
   const [zipMessage, setZipMessage] = useState('');
@@ -34,7 +36,7 @@ export function ServiceAreas({ data }: ServiceAreasProps) {
           subtitle="From downtown Manhattan to the outer boroughs, we bring premium cleaning to your doorstep."
         />
         <div className="grid lg:grid-cols-2 gap-8">
-          <div className="h-[400px] rounded-2xl overflow-hidden border border-[var(--border)]">
+          <div className="h-[400px] rounded-2xl overflow-hidden border border-[var(--border)] shadow-sm">
             <MapWrapper center={data.center as [number, number]} zoom={data.zoom} />
           </div>
 
@@ -50,11 +52,11 @@ export function ServiceAreas({ data }: ServiceAreasProps) {
                   onChange={(e) => { setZip(e.target.value); setZipMessage(''); }}
                   placeholder={`e.g. ${data.placeholderZip}`}
                   maxLength={10}
-                  className="flex-1 px-4 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--bg)] text-sm text-[var(--text)] placeholder:text-[var(--text-muted)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]"
+                  className={`${inputClass} border-[var(--border)]`}
                 />
                 <button
                   type="submit"
-                  className="px-5 py-2.5 rounded-xl bg-[var(--primary)] text-white text-sm font-semibold hover:brightness-110 transition-all"
+                  className="px-5 py-2.5 rounded-xl bg-[var(--primary)] text-white text-sm font-semibold hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 shadow-sm"
                 >
                   Check
                 </button>
@@ -74,7 +76,7 @@ export function ServiceAreas({ data }: ServiceAreasProps) {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.03 }}
-                  className="px-3 py-2 rounded-lg bg-[var(--bg-secondary)] text-sm text-[var(--text-secondary)] hover:text-[var(--primary)] hover:bg-[var(--primary)]/5 transition-colors cursor-default"
+                  className="px-3 py-2 rounded-lg bg-[var(--bg-secondary)] text-sm text-[var(--text-secondary)] hover:text-[var(--primary)] hover:bg-[var(--primary)]/5 hover:-translate-y-0.5 transition-all duration-200 cursor-default"
                 >
                   {city}
                 </motion.div>

@@ -15,7 +15,7 @@ export function TrustedBy({ data }: TrustedByProps) {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="text-center text-sm text-[var(--text-muted)] font-medium mb-8"
+          className="text-center text-xs text-[var(--text-muted)] font-medium mb-6 tracking-widest uppercase"
         >
           {data.label}
         </motion.p>
@@ -26,8 +26,8 @@ export function TrustedBy({ data }: TrustedByProps) {
               initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: idx * 0.08 }}
-              className="text-lg font-bold text-[var(--text-muted)] hover:text-[var(--text)] transition-colors cursor-default"
+              transition={{ delay: idx * 0.06 }}
+              className="text-base font-semibold text-[var(--text-muted)] hover:text-[var(--text)] transition-colors cursor-default tracking-wide"
             >
               {client}
             </motion.div>

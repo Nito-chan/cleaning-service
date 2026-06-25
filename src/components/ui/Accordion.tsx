@@ -26,10 +26,10 @@ export function Accordion({ items }: AccordionProps) {
         >
           <button
             onClick={() => toggle(idx)}
-            className="w-full flex items-center justify-between px-6 py-5 text-left focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--primary)]"
+            className="w-full flex items-center justify-between px-5 py-4 md:px-6 md:py-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[var(--primary)]"
             aria-expanded={openIndex === idx}
           >
-            <span className="text-base md:text-lg font-semibold text-[var(--text)] pr-4">
+            <span className="text-sm md:text-base font-semibold text-[var(--text)] pr-4">
               {item.question}
             </span>
             <motion.span
@@ -51,7 +51,7 @@ export function Accordion({ items }: AccordionProps) {
                 transition={{ duration: 0.3, ease: 'easeInOut' }}
                 className="overflow-hidden"
               >
-                <div className="px-6 pb-5 text-[var(--text-secondary)] leading-relaxed">
+                <div className="px-5 pb-4 md:px-6 md:pb-5 text-sm text-[var(--text-secondary)] leading-relaxed">
                   {item.answer}
                 </div>
               </motion.div>

@@ -53,24 +53,24 @@ export function Chatbot({ config }: ChatbotProps) {
     setTimeout(() => {
       setMessages((prev) => [...prev, { role: 'bot', text: getResponse(text) }]);
       setIsTyping(false);
-    }, 1000 + Math.random() * 1000);
+    }, 800 + Math.random() * 800);
   };
 
   return (
     <>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className={`fixed bottom-6 left-4 md:bottom-6 md:left-6 z-40 w-14 h-14 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all flex items-center justify-center ${
+        className={`fixed bottom-20 left-4 z-40 w-12 h-12 rounded-full shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 flex items-center justify-center md:bottom-6 md:left-6 md:w-14 md:h-14 ${
           isOpen ? 'bg-[var(--text)] text-[var(--bg)]' : 'bg-[var(--primary)] text-white'
         }`}
         aria-label="Open chat assistant"
       >
         {isOpen ? (
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
             <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
           </svg>
         ) : (
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" />
           </svg>
         )}
@@ -79,13 +79,13 @@ export function Chatbot({ config }: ChatbotProps) {
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            initial={{ opacity: 0, y: 20, scale: 0.95 }}
+            initial={{ opacity: 0, y: 16, scale: 0.95 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 20, scale: 0.95 }}
+            exit={{ opacity: 0, y: 16, scale: 0.95 }}
             transition={{ duration: 0.2 }}
-            className="fixed bottom-24 left-4 md:bottom-24 md:left-6 z-40 w-[350px] max-w-[calc(100vw-2rem)] bg-[var(--bg-card)] border border-[var(--border)] rounded-2xl shadow-xl overflow-hidden"
+            className="fixed bottom-[7.5rem] left-4 md:bottom-24 md:left-6 z-40 w-[350px] max-w-[calc(100vw-2rem)] bg-[var(--bg-card)] border border-[var(--border)] rounded-2xl shadow-xl overflow-hidden"
           >
-            <div className="bg-[var(--primary)] text-white px-4 py-3 flex items-center gap-2">
+            <div className="bg-[var(--primary)] text-white px-4 py-3 flex items-center gap-3">
               <div className="w-7 h-7 rounded-full bg-white/20 flex items-center justify-center text-xs font-bold">
                 AI
               </div>
@@ -95,14 +95,14 @@ export function Chatbot({ config }: ChatbotProps) {
               </div>
             </div>
 
-            <div className="h-80 overflow-y-auto p-4 space-y-3">
+            <div className="h-80 overflow-y-auto p-4 space-y-3 scroll-smooth">
               {messages.map((msg, idx) => (
                 <div key={idx} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
                   <div
                     className={`max-w-[80%] px-4 py-2.5 rounded-2xl text-sm leading-relaxed ${
                       msg.role === 'user'
-                        ? 'bg-[var(--primary)] text-white rounded-br-md'
-                        : 'bg-[var(--bg-secondary)] text-[var(--text)] rounded-bl-md'
+                        ? 'bg-[var(--primary)] text-white rounded-br-[4px]'
+                        : 'bg-[var(--bg-secondary)] text-[var(--text)] rounded-bl-[4px]'
                     }`}
                   >
                     {msg.text}
@@ -111,7 +111,7 @@ export function Chatbot({ config }: ChatbotProps) {
               ))}
               {isTyping && (
                 <div className="flex justify-start">
-                  <div className="bg-[var(--bg-secondary)] px-4 py-3 rounded-2xl rounded-bl-md">
+                  <div className="bg-[var(--bg-secondary)] px-4 py-3 rounded-2xl rounded-bl-[4px]">
                     <div className="flex gap-1">
                       <span className="w-2 h-2 bg-[var(--text-muted)] rounded-full animate-bounce" style={{ animationDelay: '0ms' }} />
                       <span className="w-2 h-2 bg-[var(--text-muted)] rounded-full animate-bounce" style={{ animationDelay: '150ms' }} />
@@ -134,7 +134,7 @@ export function Chatbot({ config }: ChatbotProps) {
               <button
                 type="submit"
                 disabled={!input.trim() || isTyping}
-                className="px-3 py-2 rounded-xl bg-[var(--primary)] text-white text-sm font-semibold hover:brightness-110 transition-all disabled:opacity-50"
+                className="px-3 py-2 rounded-xl bg-[var(--primary)] text-white text-sm font-semibold hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 disabled:opacity-50 disabled:hover:translate-y-0"
               >
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <line x1="22" y1="2" x2="11" y2="13" /><polygon points="22 2 15 22 11 13 2 9 22 2" />

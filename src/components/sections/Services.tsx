@@ -14,10 +14,10 @@ export function Services({ services }: ServicesProps) {
       <div className="max-w-7xl mx-auto">
         <SectionHeading
           label="Our Services"
-          title="Premium Cleaning Solutions"
+          title="Professional Cleaning Solutions"
           subtitle="From regular upkeep to deep transformations, we offer a full range of professional cleaning services tailored to your needs."
         />
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
           {services.map((service, idx) => (
             <ServiceCard key={service.id} service={service} index={idx} />
           ))}

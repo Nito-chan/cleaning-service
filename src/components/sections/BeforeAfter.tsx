@@ -27,10 +27,10 @@ export function BeforeAfter({ items }: BeforeAfterProps) {
             <button
               key={item.id}
               onClick={() => setActive(item)}
-              className={`px-5 py-2.5 rounded-full text-sm font-medium transition-all ${
+              className={`px-5 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
                 active.id === item.id
-                  ? 'bg-[var(--primary)] text-white shadow-md'
-                  : 'bg-[var(--bg-card)] text-[var(--text-secondary)] border border-[var(--border)] hover:border-[var(--primary)] hover:text-[var(--primary)]'
+                  ? 'bg-[var(--primary)] text-white shadow-sm'
+                  : 'bg-[var(--bg-card)] text-[var(--text-secondary)] border border-[var(--border)] hover:border-[var(--primary)] hover:text-[var(--primary)] hover:-translate-y-0.5'
               }`}
             >
               {item.label}
@@ -45,7 +45,7 @@ export function BeforeAfter({ items }: BeforeAfterProps) {
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: -20 }}
-              transition={{ duration: 0.3 }}
+              transition={{ duration: 0.25 }}
             >
               <ImageCompare
                 before={active.imageBefore}
@@ -53,14 +53,14 @@ export function BeforeAfter({ items }: BeforeAfterProps) {
                 beforeLabel="Before"
                 afterLabel="After"
               />
-              <div className="mt-6 flex flex-wrap items-center gap-4 justify-center text-sm">
-                <span className="px-3 py-1 rounded-full bg-[var(--primary)]/10 text-[var(--primary)] font-medium">
-                  ⏱ {active.timeSpent}
+              <div className="mt-6 flex flex-wrap items-center gap-3 justify-center text-sm">
+                <span className="px-3.5 py-1.5 rounded-full bg-[var(--primary)]/10 text-[var(--primary)] font-medium text-xs">
+                  {active.timeSpent}
                 </span>
-                <span className="px-3 py-1 rounded-full bg-[var(--secondary)]/10 text-[var(--secondary)] font-medium">
+                <span className="px-3.5 py-1.5 rounded-full bg-[var(--secondary)]/10 text-[var(--secondary)] font-medium text-xs">
                   {active.service}
                 </span>
-                <span className="text-[var(--text-muted)] italic">
+                <span className="text-[var(--text-muted)] text-sm leading-relaxed w-full text-center mt-1">
                   &ldquo;{active.review}&rdquo; — {active.author}
                 </span>
               </div>
